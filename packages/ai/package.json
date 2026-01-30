@@ -69,9 +69,9 @@
     "@types/node": "20.17.24",
     "@vercel/ai-tsconfig": "workspace:*",
     "esbuild": "^0.24.2",
-    "eslint": "8.57.1",
+    "eslint": "9.26.0",
     "eslint-config-vercel-ai": "workspace:*",
-    "tsup": "^7.2.0",
+    "tsup": "^8.3.5",
     "tsx": "^4.19.2",
     "typescript": "5.8.3",
     "zod": "3.25.76"
